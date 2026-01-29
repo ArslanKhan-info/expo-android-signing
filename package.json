@@ -1,0 +1,35 @@
+{
+  "name": "expo-android-signing",
+  "version": "1.0.1",
+  "description": "Expo config plugin to add Android release signing (keystore, gradle.properties, build.gradle)",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "expo",
+    "expo-plugin",
+    "expo-config-plugin",
+    "android",
+    "signing",
+    "keystore",
+    "release"
+  ],
+  "author": "Arslan Khan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ArslanKhan-info/expo-android-signing"
+  },
+  "homepage": "https://github.com/ArslanKhan-info/expo-android-signing#readme",
+  "bugs": {
+    "url": "https://github.com/ArslanKhan-info/expo-android-signing/issues"
+  },
+  "peerDependencies": {
+    "expo": ">=49.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
